@@ -748,6 +748,24 @@ p {
         aspect-ratio: 6000 / 2944;
         background: url("images/HEADER IMAGE.jpg")
                     center / contain no-repeat;
+   @media (max-width: 767px) {
+    .header-logo {
+        width: 65px;
+        height: auto;
+    }
+
+    .main-nav {
+        font-size: clamp(9px, 2.7vw, 15px);
+        padding: 0;
+        margin: 0;
+        gap: 3px;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: nowrap;
+    }
+
+    .main-nav .separator:last-child {
+        display: none;
     }
 }
        
