@@ -668,4 +668,46 @@ p {
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
     }
+
+   /* MOBILE HEADER ONLY */
+@media (max-width: 767px) {
+
+    .homepage-header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 8px;
+        padding: 10px 8px;
+        background-position: center center;
+    }
+
+    .header-logo {
+        width: clamp(65px, 22vw, 120px);
+        height: auto;
+        flex-shrink: 0;
+    }
+
+    .main-nav {
+        width: 100%;
+        min-width: 0;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: nowrap;
+
+        padding: 0;
+        margin: 0;
+        gap: clamp(2px, 0.6vw, 5px);
+
+        font-size: clamp(9px, 3.1vw, 18px);
+        line-height: 1.2;
+        white-space: nowrap;
+    }
+
+    .main-nav .separator:last-child {
+        display: none;
+    }
+}
 }
