@@ -714,6 +714,8 @@ p {
         background-size: 100% auto;
         background-position: center top;
         background-repeat: no-repeat;
+       min-height: 0;
+       aspect-ratio: 4 / 3;
     }
 }
 }
