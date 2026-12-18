@@ -579,6 +579,78 @@ p {
 
 
 /* =========================================================
+   MOBILE ONLY
+   Below 768px
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    .homepage-header {
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+        justify-content: flex-start;
+
+        gap: 12px;
+        padding: 16px 10px;
+
+        min-height: 70svh;
+
+        background-size: cover;
+        background-position: center center;
+    }
+
+    /* Logo */
+
+    .header-logo {
+        width: clamp(90px, 30vw, 180px);
+        max-width: 100%;
+        height: auto;
+
+        flex-shrink: 0;
+    }
+
+    .header-logo img {
+        display: block;
+
+        width: 100%;
+        height: auto;
+    }
+
+    /* Navigation */
+
+    .main-nav {
+        display: flex;
+        flex-direction: row;
+
+        justify-content: center;
+        align-items: center;
+
+        flex-wrap: nowrap;
+
+        width: 100%;
+        min-width: 0;
+
+        gap: clamp(3px, 1vw, 8px);
+
+        padding: 0;
+        margin: 0;
+
+        font-family: "phantasmagoria";
+        font-size: clamp(12px, 4vw, 24px);
+
+        white-space: nowrap;
+    }
+
+    .main-nav a,
+    .separator {
+        color: black;
+    }
+}
+
+
+/* =========================================================
    REDUCE MOTION
    Accessibility / user preference
    ========================================================= */
@@ -596,42 +668,4 @@ p {
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
     }
-
-   /* NAVIGATION */
-
-    .main-nav {
-        display: flex;
-        flex-direction: row;
-
-        justify-content: flex-end;
-        align-items: center;
-
-        flex-wrap: nowrap;
-
-        gap: clamp(2px, 0.7vw, 5px);
-
-        padding: 5px 0 0 0;
-        margin: 0;
-
-        font-family: "phantasmagoria";
-        font-size: clamp(8px, 2.5vw, 12px);
-
-        white-space: nowrap;
-
-        animation: expand 1.2s ease-out;
-    }
-
-    .main-nav a {
-        color: black;
-    }
-
-    .separator {
-        color: black;
-    }
-
-    
-
-}
-}
-
 }
