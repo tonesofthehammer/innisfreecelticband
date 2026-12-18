@@ -709,5 +709,11 @@ p {
     .main-nav .separator:last-child {
         display: none;
     }
+   @media (max-width: 767px) {
+    .homepage-header {
+        background-size: 100% auto;
+        background-position: center top;
+        background-repeat: no-repeat;
+    }
 }
 }
