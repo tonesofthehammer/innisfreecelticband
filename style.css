@@ -600,7 +600,7 @@ p {
         min-width: 0;
         justify-content: center;
         flex-wrap: nowrap;
-        padding: 0;
+        padding: 20px;
         margin: 0;
         gap: 3px;
         font-size: clamp(12px, 4vw, 21px);
