@@ -186,7 +186,7 @@ p {
 
     margin-top: 45px;
 
-   margin-bottom: 20px;
+   margin-bottom: 0px;
 
     animation: expand 1.2s ease-out;
 }
