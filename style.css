@@ -601,7 +601,7 @@ p {
         justify-content: center;
         flex-wrap: nowrap;
         padding: 0px;
-        margin: 20px;
+        margin: 0px;
         gap: 3px;
         font-size: clamp(12px, 4vw, 21px);
         line-height: 1.2;
