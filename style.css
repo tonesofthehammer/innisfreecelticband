@@ -463,8 +463,8 @@ p {
 
 @media (min-width: 1024px) {
 
-    .homepage-header {
-        min-height: 800px;
+     .homepage-header {
+        min-height: 75svh;
 
         padding-left: 8vw;
         padding-right: 8vw;
