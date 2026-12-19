@@ -603,7 +603,7 @@ p {
         padding: 0;
         margin: 0;
         gap: 3px;
-        font-size: clamp(14px, 4vw, 21px);
+        font-size: clamp(12px, 4vw, 21px);
         line-height: 1.2;
         white-space: nowrap;
     }
