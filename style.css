@@ -669,4 +669,30 @@ p {
         height: 100%;
         max-height: none;
     }
+/* SOCIAL MEDIA ICONS */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: clamp(16px, 3vw, 35px);
+    margin-top: clamp(20px, 3vw, 40px);
+}
+
+.social-links a,
+.social-links a:visited {
+    color: rgb(1, 84, 1);
+    font-size: clamp(28px, 4vw, 48px);
+
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.social-links a:hover {
+    color: black;
+    transform: scale(1.1);
+}
+
+   
 }
