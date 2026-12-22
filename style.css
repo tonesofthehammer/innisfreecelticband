@@ -729,5 +729,18 @@ p {
         object-fit: cover;
     }
 }
+
+   /* MOBILE SOCIAL ICONS */
+@media (max-width: 767px) {
+    .social-links {
+        margin-top: 32px;
+        gap: 20px;
+    }
+
+    .social-links a,
+    .social-links a:visited {
+        font-size: clamp(36px, 10vw, 48px);
+    }
+}
    
 }
