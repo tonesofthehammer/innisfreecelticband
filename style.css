@@ -28,6 +28,7 @@ a {
     text-decoration: none;
 }
 
+
 /* =========================================================
    FONTS
    ========================================================= */
@@ -186,7 +187,7 @@ p {
 
     margin-top: 45px;
 
-   margin-bottom: 0px;
+   margin-bottom: 20px;
 
     animation: expand 1.2s ease-out;
 }
@@ -463,8 +464,8 @@ p {
 
 @media (min-width: 1024px) {
 
-     .homepage-header {
-        min-height: 824px;
+    .homepage-header {
+        min-height: 800px;
 
         padding-left: 8vw;
         padding-right: 8vw;
@@ -591,7 +592,7 @@ p {
     }
 
     .header-logo {
-        width: 90px;
+        width: 71.5px;
         height: auto;
     }
 
@@ -600,10 +601,10 @@ p {
         min-width: 0;
         justify-content: center;
         flex-wrap: nowrap;
-        padding: 0px;
-        margin: 0px;
+        padding: 0;
+        margin: 0;
         gap: 3px;
-        font-size: clamp(12px, 4vw, 21px);
+        font-size: clamp(9.9px, 2.97vw, 16.5px);
         line-height: 1.2;
         white-space: nowrap;
     }
@@ -628,5 +629,42 @@ p {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* About title and paragraph spacing */
+.about-section h1 {
+    margin-bottom: 0;
+}
+
+.about-section p {
+    margin-top: clamp(12px, 2vw, 24px);
+}
+
+@media (min-width: 768px) {
+    .about-section {
+        grid-template-rows: 1fr auto auto 1fr;
+        align-content: center;
+    }
+
+    .about-section h1 {
+        grid-row: 2;
+        margin: 0;
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .about-section p {
+        grid-row: 3;
+        margin: 0;
+        padding-top: clamp(12px, 2vw, 24px);
+    }
+
+    .about-section img {
+        grid-row: 1 / 5;
+        align-self: stretch;
+        height: 100%;
+        max-height: none;
     }
 }
